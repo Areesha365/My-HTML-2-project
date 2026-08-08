@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DecodeLabs - Project 2: Responsive Web Layout</title>
+    <!-- External CSS Link -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header & Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">Decode<span>Labs</span></div>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="hamburger">&#9776;</label>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="fluid-title">The Art of Fluidity</h1>
+            <p class="fluid-text">Building Responsive Architectures from the Content Out.</p>
+            <a href="#features" class="btn">Explore Layout</a>
+        </div>
+    </section>
+
+    <!-- Features Section (CSS Grid) -->
+    <section id="features" class="container">
+        <h2 class="section-title">Responsive Features</h2>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Fluid Layouts</h3>
+                <p>Adapts seamlessly across smartphones, tablets, and desktop monitors using dynamic CSS logic.</p>
+            </div>
+            <div class="card">
+                <h3>CSS Grid Power</h3>
+                <p>Utilizes auto-fit and minmax formulas for automatically responsive column structures.</p>
+            </div>
+            <div class="card">
+                <h3>Fluid Typography</h3>
+                <p>Uses CSS clamp() functions to scale text proportionally without overflow issues.</p>
+            </div>
+            <div class="card">
+                <h3>Thumb Friendly</h3>
+                <p>Designed with touch-first principles ensuring 44px minimum target sizes for mobile users.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>&copy; 2026 DecodeLabs | Industrial Training Kit - Project 2</p>
+    </footer>
+
+</body>
+</html>
